@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 
 int main() 
 {
@@ -7,6 +8,15 @@ int main()
 
 char* RunRPS(char* player1Input, char* player2Input) 
 {
+	if ((strcmp(player1Input, "Paper") != 0) & (strcmp(player1Input, "Rock") != 0) & (strcmp(player1Input, "Scissors") != 0))
+	{
+		return "Invalid";
+	}
+
+	if ((strcmp(player2Input, "Paper") != 0) & (strcmp(player2Input, "Rock") != 0) & (strcmp(player2Input, "Scissors") != 0))
+	{
+		return "Invalid";
+	}
 
 	if (player1Input == player2Input)
 	{

@@ -10,7 +10,15 @@ namespace RPSUnitTest
 	TEST_CLASS(RPSUnitTest)
 	{
 	public:
-		
+
+		TEST_METHOD(Players_InvalidInput)
+		{
+			char* player1 = "beeeebo";
+			char* player2 = "dababababbaba";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Invalid", result);
+		}
+
 		TEST_METHOD(Players_PaperDraw)
 		{
 			char* player1 = "Paper";
@@ -35,6 +43,14 @@ namespace RPSUnitTest
 			Assert::AreEqual("Draw", result);
 		}
 
+		TEST_METHOD(Player1_InvalidInput) 
+		{
+			char* player1 = "beeeebo";
+			char* player2 = "Rock";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Invalid", result);
+		}
+
 		TEST_METHOD(Player1_PaperBeatsRock)
 		{
 			char* player1 = "Paper";
@@ -57,6 +73,14 @@ namespace RPSUnitTest
 			char* player2 = "Paper";
 			char* result = RunRPS(player1, player2);
 			Assert::AreEqual("Player1", result);
+		}
+
+		TEST_METHOD(Player2_InvalidInput)
+		{
+			char* player1 = "Scissors";
+			char* player2 = "meepob";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Invalid", result);
 		}
 
 		TEST_METHOD(Player2_PaperBeatsRock)
