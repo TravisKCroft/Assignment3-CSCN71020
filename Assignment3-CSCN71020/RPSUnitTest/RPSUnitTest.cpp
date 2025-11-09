@@ -11,12 +11,28 @@ namespace RPSUnitTest
 	{
 	public:
 		
-		TEST_METHOD(PaperBeatsRock)
+		TEST_METHOD(Player1_PaperBeatsRock)
 		{
 			char* player1 = "Paper";
 			char* player2 = "Rock";
 			char* result = RunRPS(player1, player2);
-			Assert::AreEqual("Paper", result);
+			Assert::AreEqual("Player1", result);
+		}
+
+		TEST_METHOD(Player1_RockBeatsScissors)
+		{
+			char* player1 = "Rock";
+			char* player2 = "Scissors";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Player1", result);
+		}
+
+		TEST_METHOD(Player1_ScissorsBeatPaper)
+		{
+			char* player1 = "Scissors";
+			char* player2 = "Paper";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Player1", result);
 		}
 	};
 }
