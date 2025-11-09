@@ -7,8 +7,12 @@ int main()
 
 char* RunRPS(char* player1Input, char* player2Input) 
 {
-	char* output = "Invalid";
 
+	if (player1Input == player2Input)
+	{
+		return "Draw";
+	}
+	
 	if (player1Input == "Paper" & player2Input == "Rock") 
 	{
 		return "Player1";
@@ -24,5 +28,5 @@ char* RunRPS(char* player1Input, char* player2Input)
 		return "Player1";
 	}
 
-	return output;
+	return "Invalid";
 }
