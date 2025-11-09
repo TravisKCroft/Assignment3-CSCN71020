@@ -58,5 +58,29 @@ namespace RPSUnitTest
 			char* result = RunRPS(player1, player2);
 			Assert::AreEqual("Player1", result);
 		}
+
+		TEST_METHOD(Player2_PaperBeatsRock)
+		{
+			char* player1 = "Rock";
+			char* player2 = "Paper";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Player2", result);
+		}
+
+		TEST_METHOD(Player2_RockBeatsScissors)
+		{
+			char* player1 = "Scissors";
+			char* player2 = "Rock";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Player2", result);
+		}
+
+		TEST_METHOD(Player2_ScissorsBeatPaper)
+		{
+			char* player1 = "Paper";
+			char* player2 = "Scissors";
+			char* result = RunRPS(player1, player2);
+			Assert::AreEqual("Player2", result);
+		}
 	};
 }

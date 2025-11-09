@@ -28,5 +28,10 @@ char* RunRPS(char* player1Input, char* player2Input)
 		return "Player1";
 	}
 
+	else
+	{
+		return "Player2";
+	}
+
 	return "Invalid";
 }
